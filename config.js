@@ -1,7 +1,7 @@
 // Edit only these lines before publishing your website online.
 // Leave whatsappNumber empty ("") if you do not want to show a WhatsApp number yet.
 window.ACADEMY_CONFIG = {
-  academyName: "Noor 707",
+  academyName: "Noor",
   teacherName: "Ahmad",
   tagline: "Live 1-on-1 Online Quran Classes · UK & Europe",
   whatsappNumber: "923464878442", // Digits only, with country code (+923464878442)

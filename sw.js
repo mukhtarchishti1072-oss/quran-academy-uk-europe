@@ -1,4 +1,4 @@
-const CACHE_NAME = 'noor707-v1';
+const CACHE_NAME = 'noor-v2';
 const CORE_ASSETS = [
   './',
   './index.html',
