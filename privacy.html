@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy (UK &amp; EU GDPR) | Al-Noor Quran Academy</title>
+  <meta name="description" content="How student and parent contact details are handled safely in line with UK GDPR and EU GDPR principles." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3L14.8 8.6L21 9.5L16.5 13.8L17.6 20L12 17L6.4 20L7.5 13.8L3 9.5L9.2 8.6L12 3Z"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-name" id="brand-name">Al-Noor Quran Academy</div>
+          <div class="brand-sub">UK &amp; EU Privacy Notice</div>
+        </div>
+      </a>
+      <a href="index.html#book-trial" class="nav-cta">Back to Home</a>
+    </div>
+  </header>
+
+  <main class="container legal-page">
+    <h1>Privacy Policy &amp; Child Safeguarding Notice</h1>
+    <p>We respect the privacy of families across the United Kingdom and Europe. This notice explains what information is collected when you request a free trial class and how it is protected.</p>
+
+    <h2>1. Information We Collect</h2>
+    <ul>
+      <li>Parent or adult student name and email address</li>
+      <li>Optional WhatsApp number for class scheduling reminders</li>
+      <li>Country, time zone, student age group, course choice, and teacher preference</li>
+    </ul>
+
+    <h2>2. How We Use Your Details</h2>
+    <ul>
+      <li>Only to contact you regarding your requested 3-day free trial and scheduled Quran classes</li>
+      <li>We never sell, rent, or share family contact details with third-party advertisers</li>
+      <li>Trial requests for children under 16 must be submitted by a parent or legal guardian</li>
+    </ul>
+
+    <h2>3. Online Class Safety</h2>
+    <p>All 1-on-1 sessions are conducted on Zoom or Google Meet. Parents are welcome to sit beside younger children during classes and receive monthly progress updates.</p>
+
+    <h2>4. Data Access &amp; Deletion (GDPR Rights)</h2>
+    <p>Under UK GDPR and EU GDPR, you may request a copy of your contact details or ask us to permanently delete your record at any time by emailing <strong id="privacy-email">our contact email listed on the main page</strong>.</p>
+
+    <div style="padding-top:1rem;">
+      <a href="index.html" class="btn btn-secondary">← Return to Academy Homepage</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong id="footer-brand" style="color:var(--ink);">Al-Noor Quran Academy</strong> · UK &amp; Europe Online Quran Learning</div>
+      <a href="index.html#book-trial" style="color:var(--emerald); font-weight:600;">Book 3-Day Free Trial</a>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script>
+    if (window.ACADEMY_CONFIG) {
+      document.getElementById('brand-name').textContent = window.ACADEMY_CONFIG.academyName;
+      document.getElementById('footer-brand').textContent = window.ACADEMY_CONFIG.academyName;
+      if (window.ACADEMY_CONFIG.contactEmail) {
+        document.getElementById('privacy-email').textContent = window.ACADEMY_CONFIG.contactEmail;
+      }
+    }
+  </script>
+</body>
+</html>

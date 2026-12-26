@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mukhtarchishti1072-oss.github.io/quran-academy-uk-europe/sitemap.xml
